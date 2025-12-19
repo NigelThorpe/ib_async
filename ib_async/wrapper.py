@@ -616,6 +616,10 @@ class Wrapper:
 
         self.ib.positionEvent.emit(position)
 
+    # NT HACKS
+    def displayGroupUpdated(self, _reqId: int, contractId: str):
+        self.ib.displayGroupEvent.emit(contractId)
+
     def positionEnd(self):
         self._endReq("positions")
 

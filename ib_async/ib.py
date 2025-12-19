@@ -266,6 +266,7 @@ class IB:
         "wshEvent",
         "errorEvent",
         "timeoutEvent",
+        "displayGroupEvent",  # NT HACKS
     )
 
     RequestTimeout: float = 0
@@ -307,6 +308,7 @@ class IB:
         self.wshEvent = Event("wshEvent")
         self.errorEvent = Event("errorEvent")
         self.timeoutEvent = Event("timeoutEvent")
+        self.displayGroupEvent = Event("displayGroupEvent")  # NT HACKS
 
     def __del__(self):
         self.disconnect()
